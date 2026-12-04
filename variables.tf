@@ -19,6 +19,20 @@ variable "subnet_id" {
   type        = string
 }
 
+//
+variable "root_volume_size"{
+  description = "Size of the root EBS volume in GB."
+  type = number
+  default = 50
+}
+
+variable "instance_name"{
+  description = "Name tag for the Jenkins EC2 instance."
+  type = string
+  default = "worksop-jenkins"
+}
+//
+
 variable "ingress_rules" {
   description = "Inbound security group rules for the workshop Jenkins host."
   type = list(object({
