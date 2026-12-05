@@ -9,7 +9,7 @@ ingress_rules = [
     to_port     = 22
     protocol    = "tcp"
     cidr_blocks = ["0.0.0.0/0"]
-  }
+  },
   {
 
     description = "HTTP access to Jenkins"
